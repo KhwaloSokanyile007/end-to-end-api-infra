@@ -2,6 +2,8 @@
 
 This project deploys a secure, multi-layered serverless architecture on AWS using Terraform. It demonstrates how to route traffic through public and private API Gateways across multiple subnets, allowing controlled data flow between Lambda functions and S3 for data processing and storage.
 
+__please note: this is infrastructure only, you would still need to develop the api's for end to end connection__
+
 # **The infrastructure supports the following flow:**
 
 ## Client Request → Public API Gateway
