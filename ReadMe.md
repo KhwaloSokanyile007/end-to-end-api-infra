@@ -6,17 +6,17 @@ __please note: this is infrastructure only, you would still need to develop the 
 
 # **The infrastructure supports the following flow:**
 
-## Client Request → Public API Gateway
+### Client Request → Public API Gateway
 
-## Public API Gateway → Lambda Function (Private Subnet with Egress)
+### Public API Gateway → Lambda Function (Private Subnet with Egress)
 
-## Private Subnet Lambda Function → Isolated Subnet Lambda Function (via Private API Gateway)
+### Private Subnet Lambda Function → Isolated Subnet Lambda Function (via Private API Gateway)
 
-## Isolated Subnet Lambda Function → S3 Bucket (stores processed data)
+### Isolated Subnet Lambda Function → S3 Bucket (stores processed data)
 
-## Isolated Subnet Lambda Function → Private Subnet Lambda Function (returns result)
+### Isolated Subnet Lambda Function → Private Subnet Lambda Function (returns result)
 
-## Private Subnet Lambda Function → Client (returns non-sensitive data)
+### Private Subnet Lambda Function → Client (returns non-sensitive data)
 
 END-TO-END-API-INFRA/
 │
@@ -75,29 +75,29 @@ __please note: you must have an existing s3 bucket and dynamo table to store sta
 
 # **Security Highlights:**
 
-## AWS WAFv2 WebACL with managed rule sets (common threat protections)
+### AWS WAFv2 WebACL with managed rule sets (common threat protections)
 
-## VPC isolation between public, private, and isolated subnets
+### VPC isolation between public, private, and isolated subnets
 
-## Least privilege IAM policies for Lambda and API Gateway roles
+### Least privilege IAM policies for Lambda and API Gateway roles
 
-## S3 bucket encryption and private access only
+### S3 bucket encryption and private access only
 
-## No direct internet access for private or isolated subnets
+### No direct internet access for private or isolated subnets
 
 # **Technologies Used:**
 
-## Terraform – Infrastructure as Code
+### Terraform – Infrastructure as Code
 
-## AWS Lambda – Serverless compute
+### AWS Lambda – Serverless compute
 
-## API Gateway (Public & Private) – API routing and isolation
+### API Gateway (Public & Private) – API routing and isolation
 
-## AWS WAFv2 – Web application firewall protection
+### AWS WAFv2 – Web application firewall protection
 
-## S3 – Data storage
+### S3 – Data storage
 
-## VPC & Endpoints – Secure network segmentation
+### VPC & Endpoints – Secure network segmentation
 
 # Author:
 ## Khwalo Sokanyile
