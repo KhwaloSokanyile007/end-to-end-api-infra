@@ -47,6 +47,8 @@ END-TO-END-API-INFRA/
 ### terraform init
 ![Terraform Init](images/c1.png)
 
+__please note: you must have an existing s3 bucket and dynamo table to store state and lock it__
+
 ### Create and review the execution plan:
 ### terraform plan -out=tfplan
 ![Terraform Plan](images/c2.png)
@@ -73,7 +75,7 @@ END-TO-END-API-INFRA/
 
 # **Security Highlights:**
 
-## AWS WAFv2 WebACL with managed rule sets (SQLi, XSS, and common threat protections)
+## AWS WAFv2 WebACL with managed rule sets (common threat protections)
 
 ## VPC isolation between public, private, and isolated subnets
 
